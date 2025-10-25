@@ -1,0 +1,11 @@
+# XAMPP and local environment files
+xampp/
+vendor/
+.env
+*.log
+
+# IDE or system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
